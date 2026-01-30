@@ -1,0 +1,5 @@
+{
+  "name": "SkyEstimate Pro",
+  "description": "A professional-grade roof estimation and photogrammetry tool that uses drone imagery and SRT telemetry data to calculate roof dimensions, area, and components with high precision using Gemini AI.",
+  "requestFramePermissions": []
+}
